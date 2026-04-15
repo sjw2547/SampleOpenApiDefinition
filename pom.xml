@@ -1,10 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
   <groupId>uk.ac.ou.sjw2547</groupId>
   <artifactId>openapi-example</artifactId>
   <packaging>pom</packaging>
   <name>Example OpenAPI yaml file</name>
+  <modules>
+    <module>openapi-sample-idl</module>
+    <module>openapi-sample-vertx-client</module>
+  </modules>
   <version>1.0.0</version>
 
+  <scm>
+    <url>https://github.com/sjw2547/SampleOpenApiDefinition.git</url>
+    <tag>HEAD</tag>
+  </scm>
+
+  <properties>
+    <api.specfile.name>openapi.yaml</api.specfile.name>
+
+    <dependency-plugin.version>3.8.1</dependency-plugin.version>
+    <openapi-plugin.version>7.22.0-SNAPSHOT</openapi-plugin.version>
+    <resources-plugin.version>3.3.1</resources-plugin.version>
+  </properties>
+  <dependencyManagement>
+    <dependencies>
+
+    </dependencies>
+  </dependencyManagement>
+
+
+  <build>
+    <pluginManagement>
+      <plugins>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-resources-plugin</artifactId>
+          <version>${resources-plugin.version}</version>
+        </plugin>
+      </plugins>
+    </pluginManagement>
+  </build>
 </project>
